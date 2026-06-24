@@ -1,24 +1,24 @@
-    # Ferretería El Martillo
+# Ferretería El Martillo
 
-    Proyecto de diseño de base de datos relacional para la gestión de inventario de una ferretería.
+Proyecto de diseño de base de datos relacional para la gestión de inventario de una ferretería.
 
-    ## Funcionalidades
+## Funcionalidades
 
-    - Registro de productos.
-    - Organización por categorías.
-    - Control de inventario.
-    - Gestión de ubicaciones.
-    - Administración de proveedores.
-    - Relación entre productos y proveedores.
+- Registro de productos.
+- Organización por categorías.
+- Control de inventario.
+- Gestión de ubicaciones.
+- Administración de proveedores.
+- Relación entre productos y proveedores.
 
-    ## Herramientas utilizadas
+## Herramientas utilizadas
 
-    - Draw.io
-    - SQL
-    - Modelo Entidad-Relación (E-R)
-    - Modelo Relacional
+- Draw.io
+- SQL
+- Modelo Entidad-Relación (E-R)
+- Modelo Relacional
 
-    ## Autor
+  ## Autor
 
-    Santiago Toledo Silvera
-    Juan Santiago Lagos
+  Santiago Toledo Silvera
+  Juan Santiago Lagos
